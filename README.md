@@ -24,5 +24,7 @@ I love building clean, responsive websites. I'm learning frontend development by
 | Intro of Bootstrap | HTML, CSS, Bootstrap | [View](https://rakibul08.github.io/intro-of-bootstrap/) |
 
 ## 📫 Contact
-- 💼 LinkedIn: [rakibul-web-dev](https://www.linkedin.com/in/rakibul-web-dev)
-- ✉️ Email: rakibul0001a@gmail.com
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakibul-web-dev)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibul0001a@gmail.com)
+
