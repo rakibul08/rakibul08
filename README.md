@@ -4,7 +4,7 @@
 
 </div>
 
-**Frontend Developer (Fresher)** from Rajshahi, Bangladesh 🇧🇩
+**Frontend Developer  from Rajshahi, Bangladesh 🇧🇩
 Diploma in Computer Technology student at BIIT (Expected 2027)
 
 ## 🚀 About Me
