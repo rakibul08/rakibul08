@@ -1,4 +1,4 @@
-<div align="center">
+<div >
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Md%20Rakibul%20Hasan&fontSize=40&fontColor=ffffff&desc=Frontend%20Developer%20&descSize=18&descAlignY=65)
 
