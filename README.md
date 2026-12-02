@@ -2,11 +2,7 @@
   <img src="./header.svg" alt="Md Rakibul Hasan - Front-End Developer" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rakibul-web-dev"><img src="https://img.shields.io/badge/LinkedIn-111822?style=for-the-badge&logo=linkedin&logoColor=61DAFB" alt="LinkedIn" /></a>
-  <a href="mailto:rakibul0001a@gmail.com"><img src="https://img.shields.io/badge/Email-111822?style=for-the-badge&logo=gmail&logoColor=61DAFB" alt="Email" /></a>
-  <a href="https://github.com/rakibul08"><img src="https://img.shields.io/badge/LIVE_PROJECT-111822?style=for-the-badge&logo=vercel&logoColor=61DAFB" alt="Live Project" /></a>
-</p>
+<p align="center"> <img src="./header.svg" alt="Md Rakibul Hasan - Front-End Developer" width="100%" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/rakibul-web-dev"><img src="https://img.shields.io/badge/LinkedIn-20232a?style=for-the-badge&logo=linkedin&logoColor=61DAFB" alt="LinkedIn" /></a> <a href="mailto:rakibul0001a@gmail.com"><img src="https://img.shields.io/badge/Email-20232a?style=for-the-badge&logo=gmail&logoColor=61DAFB" alt="Email" /></a> </p>
 
 <p align="center">
   <b>Front-End Developer from Rajshahi, Bangladesh 🇧🇩</b> • <b>Diploma in Computer Technology at BIIT (Expected 2027)</b>
