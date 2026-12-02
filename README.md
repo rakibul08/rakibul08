@@ -2,9 +2,11 @@
   <img src="./header.svg" alt="Md Rakibul Hasan - Front-End Developer" width="100%" />
 </p>
 <p align="center">
-  <a href="www.linkedin.com/in/rakibul-web-dev">
+
+  <a href="https://www.linkedin.com/in/rakibul-web-dev/" target="_blank">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1&pause=100000&color=38BDF8&background=1A1E24&center=true&vCenter=true&width=120&height=42&lines=LINKEDIN" alt="LINKEDIN" />
   </a>
+
   &nbsp;
   <a href="mailto:YOUR_EMAIL@gmail.com">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1&pause=100000&color=38BDF8&background=1A1E24&center=true&vCenter=true&width=95&height=42&lines=EMAIL" alt="EMAIL" />
