@@ -73,7 +73,7 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 
 ---
 
-## Contact
+# Contact
 
 <p align="center">
   <a href="mailto:rakibul0001a@gmail.com">
