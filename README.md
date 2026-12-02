@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./header.svg" alt="Md Rakibul Hasan - Front-End Developer" width="100%" />
 </p>
-<p align="left">
+<p align="center">
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1&pause=100000&color=38BDF8&background=1A1E24&center=true&vCenter=true&width=120&height=42&lines=LINKEDIN" alt="LINKEDIN" />
   </a>
