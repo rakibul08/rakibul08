@@ -6,7 +6,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1&pause=100000&color=38BDF8&background=1A1E24&center=true&vCenter=true&width=120&height=42&lines=LINKEDIN" alt="LINKEDIN" />
   </a>
   &nbsp;
-  <a href="mailto:rakibul0001a@gmail.com">
+  <a href="rakibul0001a@gmail.com">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1&pause=100000&color=38BDF8&background=1A1E24&center=true&vCenter=true&width=95&height=42&lines=EMAIL" alt="EMAIL" />
   </a>
   &nbsp;
