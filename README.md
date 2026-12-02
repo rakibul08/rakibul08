@@ -76,8 +76,7 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakibul-web-dev)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibul0001a@gmail.com)
+<a href="mailto:rakibul0001a@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Gmail-111822?style=for-the-badge&logo=gmail&logoColor=61DAFB" alt="Gmail" />
+</a>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d131a,50:111822,100:61DAFB&height=95&section=footer" alt="footer" />
-</p>
