@@ -71,8 +71,8 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 # Contact
 
 <p align="center">
-  <a href="mailto:rakibul0001a@gmail.com" style="display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: inherit;">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/gmail.svg" width="20" alt="Gmail">
+  <a href="mailto:rakibul0001a@gmail.com" style="display: inline-flex; align-items: center;; text-decoration: none;">
+    <img src="https://img.shields.io/badge/Gmail-111822?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
     <span>rakibul0001a@gmail.com</span>
   </a>
 </p>
