@@ -1,26 +1,6 @@
 <p align="center">
-  <svg viewBox="0 0 1200 320" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Md Rakibul Hasan - Front-End Developer">
-    <defs>
-      <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#1a2229" />
-        <stop offset="55%" stop-color="#1c2730" />
-        <stop offset="100%" stop-color="#161f26" />
-      </linearGradient>
-      <radialGradient id="glowOrb" cx="50%" cy="50%" r="50%">
-        <stop offset="0%" stop-color="#61DAFB" stop-opacity="0.16" />
-        <stop offset="100%" stop-color="#61DAFB" stop-opacity="0" />
-      </radialGradient>
-      <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
-        <feGaussianBlur stdDeviation="4" result="blur" />
-        <feMerge>
-          <feMergeNode in="blur" />
-          <feMergeNode in="SourceGraphic" />
-        </feMerge>
-      </filter>
-      <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-        <circle cx="12" cy="12" r="1.4" fill="#4b6375" fill-opacity="0.35" />
-      </pattern>
-    </defs>
+  <img src="./header.svg" alt="Md Rakibul Hasan - Front-End Developer" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rakibul-web-dev"><img src="https://img.shields.io/badge/LinkedIn-20232a?style=for-the-badge&logo=linkedin&logoColor=61DAFB" alt="LinkedIn" /></a>
@@ -84,6 +64,6 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20232a,50:0d3440,100:20232a&height=100&section=footer" alt="footer" />
 </p>
-```[cite: 1, 2]
+```[cite: 2]
 
-If you paste the original `header.svg` text code directly, I can merge the exact original SVG code with `README.md` without any visual approximation[cite: 1, 2].
+এটুকুই `README.md`-তে রেখে `header.svg`-এর পাশে commit করে দিন।
