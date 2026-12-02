@@ -1,138 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Md Rakibul Hasan - Front-End Developer">
-  <defs>
-    
-    <pattern id="dotGrid" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="3" cy="3" r="1.15" fill="#334155" fill-opacity="0.55" />
-    </pattern>
+<p align="center">
+  <img src="./header.svg" alt="Md Rakibul Hasan - Front-End Developer" width="100%" />
+</p>
 
-    
-    <radialGradient id="reactGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#61DAFB" stop-opacity="0.22" />
-      <stop offset="65%" stop-color="#61DAFB" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#61DAFB" stop-opacity="0" />
-    </radialGradient>
+<p align="center">
+  <a href="https://www.linkedin.com/in/rakibul-web-dev"><img src="https://img.shields.io/badge/LinkedIn-20232a?style=for-the-badge&logo=linkedin&logoColor=61DAFB" alt="LinkedIn" /></a>
+  <a href="mailto:rakibul0001a@gmail.com"><img src="https://img.shields.io/badge/Email-20232a?style=for-the-badge&logo=gmail&logoColor=61DAFB" alt="Email" /></a>
+</p>
 
-    
-    <filter id="cyanGlowFilter" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+**Front-End Developer from Rajshahi, Bangladesh 🇧🇩 | Diploma in Computer Technology student at BIIT (Expected 2027)**
 
-    
-    <linearGradient id="bottomBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0f1722" stop-opacity="0.2" />
-      <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.75" />
-      <stop offset="70%" stop-color="#61DAFB" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.5" />
-    </linearGradient>
+## 🚀 About Me
 
-    
-    <path id="orbitPath1" d="M 907,160 A 68,25 0 1,1 1043,160 A 68,25 0 1,1 907,160" />
-    <path id="orbitPath2" d="M 931,101.1 A 68,25 60 1,1 999,218.9 A 68,25 60 1,1 931,101.1" />
-    <path id="orbitPath3" d="M 999,101.1 A 68,25 120 1,1 931,218.9 A 68,25 120 1,1 999,101.1" />
-  </defs>
+I'm a passionate Front-End Developer who loves building clean, responsive and user-friendly web applications. I turn UI designs into interactive web pages using HTML5, CSS3, JavaScript, Tailwind CSS and React.
 
-  
-  <rect x="0" y="0" width="1200" height="320" rx="14" fill="#0d131a" />
-  <rect x="2" y="2" width="1196" height="316" rx="12" fill="#111822" />
-  <rect x="2" y="2" width="1196" height="316" rx="12" fill="url(#dotGrid)" />
+My goal is to grow into a Senior Front-End Developer within the next 4–5 years, working with local and global organizations. Currently open to internship and entry-level Front-End Developer opportunities.
 
-  
-  <text x="82" y="70" fill="#38bdf8" font-family="&#39;Fira Code&#39;, &#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="16" font-weight="500" letter-spacing="0.4">
-    &lt;FrontEndDeveloper /&gt;
-  </text>
+## 💼 Experience
 
-  <text x="80" y="132" fill="#f8fafc" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8">
-    Md Rakibul Hasan
-  </text>
+**Front-End Developer (Intern)**, Creative IT Institute (4 months)
 
-  
-  <rect x="82" y="154" width="96" height="4.5" rx="2.25" fill="#61DAFB">
-    <animate attributeName="width" values="88;112;88" dur="3.6s" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" repeatCount="indefinite" />
-  </rect>
+- Completed an intensive internship under the mentorship of industry trainers.
+- Built clean, responsive and mobile-friendly user interfaces from scratch.
+- Converted UI designs into interactive web pages using HTML5, CSS3, JavaScript and Tailwind CSS.
+- Practiced clean code structure, debugging and cross-browser compatibility on real-world tasks.
 
-  
-  <text x="82" y="192" fill="#94a3b8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="22" font-weight="500">
-    Front-End Developer <tspan fill="#475569">|</tspan> React <tspan fill="#475569">|</tspan> Tailwind CSS
-  </text>
+## 🎓 Education & Training
 
-  
-  <g transform="translate(82, 256)" font-family="&#39;Fira Code&#39;, &#39;Consolas&#39;, &#39;Courier New&#39;, monospace" font-size="20" font-weight="500">
-    
-    <text x="0" y="0" opacity="0">
-      <tspan fill="#38bdf8">const</tspan>
-      <tspan fill="#cbd5e1"> role = </tspan>
-      <tspan fill="#fde047">"Front-End Developer"</tspan>
-      <tspan fill="#94a3b8">;</tspan>
-      <animate attributeName="opacity" values="0;1;1;0;0;0" keyTimes="0;0.05;0.28;0.333;0.99;1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1; 0.4 0 0.2 1; 0 0 1 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
-      <animate attributeName="y" values="12;0;0;-8;12;12" keyTimes="0;0.05;0.28;0.333;0.99;1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1; 0.4 0 0.2 1; 0 0 1 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
-    </text>
+- **Diploma in Computer Technology**, Bangladesh Institute of Information Technology (BIIT), 8th Semester (CGPA 3.46/4.00 up to 7th Semester)
+- **Front-End Development Training**, Creative IT Institute (4 months): HTML5, CSS3, Tailwind CSS, Bootstrap, JavaScript, React, Git & GitHub
 
-    
-    <text x="0" y="12" opacity="0">
-      <tspan fill="#38bdf8">useEffect</tspan>
-      <tspan fill="#94a3b8">(() =&gt; { </tspan>
-      <tspan fill="#facc15">buildCleanUI</tspan>
-      <tspan fill="#94a3b8">(); }, []);</tspan>
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.333;0.385;0.615;0.666;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.4 0 0.2 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
-      <animate attributeName="y" values="12;12;0;0;-8;12" keyTimes="0;0.333;0.385;0.615;0.666;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.4 0 0.2 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
-    </text>
+## 🛠️ Tech Stack
 
-    
-    <text x="0" y="12" opacity="0">
-      <tspan fill="#f472b6">return</tspan>
-      <tspan fill="#94a3b8"> &lt;</tspan>
-      <tspan fill="#61DAFB">Portfolio</tspan>
-      <tspan fill="#38bdf8"> open</tspan>
-      <tspan fill="#94a3b8">={</tspan>
-      <tspan fill="#fb923c">true</tspan>
-      <tspan fill="#94a3b8">}/&gt;;</tspan>
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.666;0.718;0.948;0.998;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.4 0 0.2 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
-      <animate attributeName="y" values="12;12;0;0;-8;12" keyTimes="0;0.666;0.718;0.948;0.998;1" calcMode="spline" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.4 0 0.2 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
-    </text>
-  </g>
+<table align="center">
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" /><br /><sub><b>HTML5</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" /><br /><sub><b>CSS3</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" /><br /><sub><b>React</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" /><br /><sub><b>Tailwind CSS</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/daisyui/5A0EF8" width="48" height="48" alt="DaisyUI" /><br /><sub><b>DaisyUI</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap" /><br /><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub" /></picture><br /><sub><b>GitHub</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
 
-  
-  <circle cx="975" cy="160" r="126" fill="url(#reactGlow)">
-    <animate attributeName="r" values="122;130;122" dur="3.6s" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.8;1;0.8" dur="3.6s" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" repeatCount="indefinite" />
-  </circle>
+**Skills:** Responsive Web Design • UI/UX Implementation • DOM Manipulation • Version Control (Git & GitHub) • Cross-Browser Compatibility
 
-  
-  <g filter="url(#cyanGlowFilter)">
-    <g fill="none" stroke="#61DAFB" stroke-width="6">
-      <ellipse cx="975" cy="160" rx="68" ry="25" />
-      <ellipse cx="975" cy="160" rx="68" ry="25" transform="rotate(60 975 160)" />
-      <ellipse cx="975" cy="160" rx="68" ry="25" transform="rotate(120 975 160)" />
-      <animateTransform attributeName="transform" type="rotate" from="0 975 160" to="360 975 160" dur="14s" repeatCount="indefinite" />
-    </g>
-    <circle cx="975" cy="160" r="11" fill="#61DAFB">
-      <animate attributeName="r" values="10.5;12;10.5" dur="2.8s" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" repeatCount="indefinite" />
-    </circle>
-  </g>
+## 🌱 Currently
 
-  
-  <circle r="4.8" fill="#ffffff">
-    <animateMotion dur="4.2s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#orbitPath1" />
-    </animateMotion>
-  </circle>
+- Building web projects regularly and improving them step by step
+- Sharing technical insights on LinkedIn and joining coding challenges
+- Exploring new web technologies
 
-  <circle r="4.5" fill="#ffffff">
-    <animateMotion dur="5.4s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#orbitPath2" />
-    </animateMotion>
-  </circle>
+## 📫 Contact
 
-  <circle r="4.5" fill="#ffffff">
-    <animateMotion dur="4.8s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#orbitPath3" />
-    </animateMotion>
-  </circle>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakibul-web-dev)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibul0001a@gmail.com)
 
-  
-  <rect x="2" y="314" width="1196" height="4" rx="2" fill="url(#bottomBarGrad)" />
-</svg>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20232a,50:0d3440,100:20232a&height=100&section=footer" alt="footer" />
+</p>
