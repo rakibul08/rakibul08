@@ -1,77 +1,49 @@
 <p align="center">
- <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Md Rakibul Hasan - Front-End Developer">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1b1e24"/>
-      <stop offset="0.6" stop-color="#20232a"/>
-      <stop offset="1" stop-color="#0d3440"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#61DAFB" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#61DAFB"/>
-      <stop offset="1" stop-color="#61DAFB" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#61DAFB" fill-opacity="0.12"/>
-    </pattern>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <style>
-    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .sans { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .spin { animation: spin 24s linear infinite; transform-origin: 0 0; }
-    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 0 0; }
-    .rise { animation: rise 1.2s ease-out both; }
-    .line { opacity: 0; animation: cycle 9s infinite; }
-    .l2 { animation-delay: 3s; }
-    .l3 { animation-delay: 6s; }
-    .cursor { animation: blink 1s steps(1) infinite; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.25); } }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes cycle { 0% { opacity: 0; transform: translateY(8px); } 6% { opacity: 1; transform: translateY(0); } 30% { opacity: 1; transform: translateY(0); } 36% { opacity: 0; transform: translateY(-8px); } 100% { opacity: 0; } }
-    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
-  </style>
+  <svg viewBox="0 0 1200 320" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Md Rakibul Hasan - Front-End Developer">
+    <defs>
+      <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1a2229" />
+        <stop offset="55%" stop-color="#1c2730" />
+        <stop offset="100%" stop-color="#161f26" />
+      </linearGradient>
+      <radialGradient id="glowOrb" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#61DAFB" stop-opacity="0.16" />
+        <stop offset="100%" stop-color="#61DAFB" stop-opacity="0" />
+      </radialGradient>
+      <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="4" result="blur" />
+        <feMerge>
+          <feMergeNode in="blur" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+      <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+        <circle cx="12" cy="12" r="1.4" fill="#4b6375" fill-opacity="0.35" />
+      </pattern>
+    </defs>
 
-  <rect width="1000" height="300" fill="url(#bg)"/>
-  <rect width="1000" height="300" fill="url(#dots)"/>
-  <rect x="0" y="296" width="1000" height="4" fill="url(#bar)"/>
+    <!-- Background & Subtle Dot Grid -->
+    <rect width="1200" height="320" fill="url(#bgGrad)" />
+    <rect width="1200" height="320" fill="url(#dotGrid)" />
 
-  <g class="rise">
-    <text x="60" y="64" class="mono" font-size="17" fill="#61DAFB">&lt;FrontEndDeveloper /&gt;</text>
-    <text x="60" y="130" class="sans" font-size="54" font-weight="700" fill="#ffffff">Md Rakibul Hasan</text>
-    <rect x="62" y="146" width="90" height="4" rx="2" fill="#61DAFB"/>
-    <text x="60" y="182" class="sans" font-size="22" fill="#9fdcf0" letter-spacing="1.5">Front-End Developer  |  React  |  Tailwind CSS</text>
-  </g>
+    <!-- Left Accent Line & Center Marker -->
+    <line x1="78" y1="154" x2="178" y2="154" stroke="#61DAFB" stroke-width="4.5" stroke-linecap="round" />
+    <rect x="622" y="236" width="12" height="22" rx="1" fill="#61DAFB" />
 
-  <g class="mono" font-size="19" fill="#61DAFB">
-    <text x="60" y="238" class="line">const role = <tspan fill="#f5e6b3">"Front-End Developer"</tspan>;</text>
-    <text x="60" y="238" class="line l2">useEffect(() =&gt; { <tspan fill="#f5e6b3">buildCleanUI()</tspan>; }, []);</text>
-    <text x="60" y="238" class="line l3">return &lt;Portfolio <tspan fill="#f5e6b3">open</tspan>={true} /&gt;;</text>
-    <rect x="520" y="222" width="10" height="22" fill="#61DAFB" class="cursor"/>
-  </g>
+    <!-- Right React Emblem -->
+    <circle cx="980" cy="158" r="142" fill="#23313c" fill-opacity="0.55" />
+    <circle cx="980" cy="158" r="110" fill="url(#glowOrb)" />
 
-  <g transform="translate(820,150)">
-    <circle r="120" fill="#61DAFB" fill-opacity="0.05"/>
-    <g class="spin" filter="url(#glow)">
-      <g fill="none" stroke="#61DAFB" stroke-width="5">
-        <ellipse rx="95" ry="36"/>
-        <ellipse rx="95" ry="36" transform="rotate(60)"/>
-        <ellipse rx="95" ry="36" transform="rotate(120)"/>
-      </g>
-      <g fill="#ffffff">
-        <circle r="6"><animateMotion dur="3s" repeatCount="indefinite" path="M95,0 A95,36 0 1,1 -95,0 A95,36 0 1,1 95,0"/></circle>
-        <g transform="rotate(60)"><circle r="6"><animateMotion dur="4s" repeatCount="indefinite" path="M95,0 A95,36 0 1,1 -95,0 A95,36 0 1,1 95,0"/></circle></g>
-        <g transform="rotate(120)"><circle r="6"><animateMotion dur="5s" repeatCount="indefinite" path="M95,0 A95,36 0 1,1 -95,0 A95,36 0 1,1 95,0"/></circle></g>
-      </g>
+    <g transform="translate(980, 158)" filter="url(#neonGlow)" fill="none" stroke="#61DAFB" stroke-width="6.5">
+      <ellipse rx="84" ry="32" />
+      <ellipse rx="84" ry="32" transform="rotate(60)" />
+      <ellipse rx="84" ry="32" transform="rotate(120)" />
+      <circle r="13" fill="#61DAFB" stroke="none" />
     </g>
-    <circle r="12" fill="#61DAFB" class="pulse" filter="url(#glow)"/>
-  </g>
-</svg>
 
+    <!-- Bottom Accent Bar -->
+    <rect x="0" y="314" width="1200" height="6" fill="#3a7d94" fill-opacity="0.65" />
+  </svg>
 </p>
 
 <p align="center">
@@ -136,3 +108,6 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20232a,50:0d3440,100:20232a&height=100&section=footer" alt="footer" />
 </p>
+```[cite: 1, 2]
+
+If you paste the original `header.svg` text code directly, I can merge the exact original SVG code with `README.md` without any visual approximation[cite: 1, 2].
