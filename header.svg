@@ -1,2 +1,30 @@
-[https://github.com/rakibul08/rakibul08/blob/main/header.svg]
-(https://github.com/rakibul08/rakibul08/blob/main/header.svg)
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Md Rakibul Hasan - Front-End Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2229" />
+      <stop offset="50%" stop-color="#1c2730" />
+      <stop offset="100%" stop-color="#161f26" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#61DAFB" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#61DAFB" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)" />
+
+  <line x1="78" y1="154" x2="178" y2="154" stroke="#61DAFB" stroke-width="5" stroke-linecap="round" />
+  <rect x="622" y="236" width="12" height="22" rx="2" fill="#61DAFB" />
+
+  <circle cx="980" cy="158" r="142" fill="#23313c" fill-opacity="0.6" />
+  <circle cx="980" cy="158" r="115" fill="url(#glow)" />
+
+  <g transform="translate(980, 158)" fill="none" stroke="#61DAFB" stroke-width="6.5">
+    <ellipse rx="84" ry="32" />
+    <ellipse rx="84" ry="32" transform="rotate(60)" />
+    <ellipse rx="84" ry="32" transform="rotate(120)" />
+    <circle r="13" fill="#61DAFB" stroke="none" />
+  </g>
+
+  <rect x="0" y="314" width="1200" height="6" fill="#3a7d94" fill-opacity="0.7" />
+</svg>
