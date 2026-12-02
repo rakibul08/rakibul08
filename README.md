@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Md%20Rakibul%20Hasan&fontSize=40&fontColor=ffffff&desc=Front-End%20Developer&descSize=18&descAlignY=65" alt="header" />
+  <img src="./header.svg" alt="Md Rakibul Hasan - Front-End Developer" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rakibul-web-dev"><img src="https://img.shields.io/badge/LinkedIn-20232a?style=for-the-badge&logo=linkedin&logoColor=61DAFB" alt="LinkedIn" /></a>
+  <a href="mailto:rakibul0001a@gmail.com"><img src="https://img.shields.io/badge/Email-20232a?style=for-the-badge&logo=gmail&logoColor=61DAFB" alt="Email" /></a>
 </p>
 
 **Front-End Developer from Rajshahi, Bangladesh 🇧🇩 | Diploma in Computer Technology student at BIIT (Expected 2027)**
@@ -26,27 +31,24 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 
 ## 🛠️ Tech Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<table align="center">
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" /><br /><sub><b>HTML5</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" /><br /><sub><b>CSS3</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" /><br /><sub><b>React</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" /><br /><sub><b>Tailwind CSS</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/daisyui/5A0EF8" width="48" height="48" alt="DaisyUI" /><br /><sub><b>DaisyUI</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap" /><br /><sub><b>Bootstrap</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" /><br /><sub><b>Git</b></sub></td>
+    <td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" alt="GitHub" /></picture><br /><sub><b>GitHub</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" /><br /><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
 
 **Skills:** Responsive Web Design • UI/UX Implementation • DOM Manipulation • Version Control (Git & GitHub) • Cross-Browser Compatibility
-
-## 📂 Featured Projects
-
-| Project              | Tech                                          | Live                                                    |
-| -------------------- | --------------------------------------------- | ------------------------------------------------------- |
-| Deshi Deals          | HTML, Tailwind CSS, DaisyUI, JavaScript (DOM) | [View](https://rakibul08.github.io/deshi-deals-main/)   |
-| Shakib Intro         | HTML, Tailwind CSS (CLI), fully responsive    | [View](https://rakibul08.github.io/shakibIntro/)        |
-| Number Guessing Game | HTML, CSS, JavaScript                         | [Play](https://rakibul08.github.io/number-guess-game/)  |
-| Intro of Bootstrap   | HTML, CSS, Bootstrap                          | [View](https://rakibul08.github.io/intro-of-bootstrap/) |
 
 ## 🌱 Currently
 
@@ -58,3 +60,7 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakibul-web-dev)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibul0001a@gmail.com)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20232a,50:0d3440,100:20232a&height=100&section=footer" alt="footer" />
+</p>
