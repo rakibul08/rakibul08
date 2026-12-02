@@ -22,30 +22,6 @@
       </pattern>
     </defs>
 
-    <!-- Background & Subtle Dot Grid -->
-    <rect width="1200" height="320" fill="url(#bgGrad)" />
-    <rect width="1200" height="320" fill="url(#dotGrid)" />
-
-    <!-- Left Accent Line & Center Marker -->
-    <line x1="78" y1="154" x2="178" y2="154" stroke="#61DAFB" stroke-width="4.5" stroke-linecap="round" />
-    <rect x="622" y="236" width="12" height="22" rx="1" fill="#61DAFB" />
-
-    <!-- Right React Emblem -->
-    <circle cx="980" cy="158" r="142" fill="#23313c" fill-opacity="0.55" />
-    <circle cx="980" cy="158" r="110" fill="url(#glowOrb)" />
-
-    <g transform="translate(980, 158)" filter="url(#neonGlow)" fill="none" stroke="#61DAFB" stroke-width="6.5">
-      <ellipse rx="84" ry="32" />
-      <ellipse rx="84" ry="32" transform="rotate(60)" />
-      <ellipse rx="84" ry="32" transform="rotate(120)" />
-      <circle r="13" fill="#61DAFB" stroke="none" />
-    </g>
-
-    <!-- Bottom Accent Bar -->
-    <rect x="0" y="314" width="1200" height="6" fill="#3a7d94" fill-opacity="0.65" />
-  </svg>
-</p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/rakibul-web-dev"><img src="https://img.shields.io/badge/LinkedIn-20232a?style=for-the-badge&logo=linkedin&logoColor=61DAFB" alt="LinkedIn" /></a>
   <a href="mailto:rakibul0001a@gmail.com"><img src="https://img.shields.io/badge/Email-20232a?style=for-the-badge&logo=gmail&logoColor=61DAFB" alt="Email" /></a>
