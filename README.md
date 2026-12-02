@@ -64,6 +64,3 @@ My goal is to grow into a Senior Front-End Developer within the next 4–5 years
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20232a,50:0d3440,100:20232a&height=100&section=footer" alt="footer" />
 </p>
-```[cite: 2]
-
-এটুকুই `README.md`-তে রেখে `header.svg`-এর পাশে commit করে দিন।
