@@ -10,9 +10,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1&pause=100000&color=38BDF8&background=1A1E24&center=true&vCenter=true&width=95&height=42&lines=EMAIL" alt="EMAIL" />
   </a>
   &nbsp;
-  <a href="YOUR_LIVE_PROJECT_URL">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1&pause=100000&color=38BDF8&background=1A1E24&center=true&vCenter=true&width=155&height=42&lines=LIVE+PROJECT" alt="LIVE PROJECT" />
-  </a>
+ 
 </p>
 
 <p align="center">
